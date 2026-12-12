@@ -1,5 +1,7 @@
 # Orca Companion Kit
 
+> **已停止維護（2026 年 12 月）**：這個工具包不再更新，repo 已封存（archive），內容保留供參考；之後的 Orca 版本不保證相容。
+
 讓 AI agent（Claude Code、Codex……）幫你做一套自己的 [Orca](https://github.com/stablyai/orca) 外觀：主題配色、會陪你寫程式的桌面小寵物、自訂游標，必要時再加終端機配色和通知音效。做好的東西只會放在你的電腦裡（`~/.orca/themer/`），Orca 更新後照樣能用。
 
 ![Orca 套上範例主題「棉花夜空」：終端機打字時迸出火花、右上角是連擊數，左下角是範例寵物 Puff](docs/images/hero.png)
